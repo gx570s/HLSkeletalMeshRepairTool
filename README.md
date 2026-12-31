@@ -86,7 +86,7 @@ python -m PyInstaller --onefile --console --name repair_mods --distpath .\MANIFE
 
 3. Check that `MANIFEST\deserialise\repair_mods.exe` now exists. The ZIP contains no executable. It appears only after a successful build.
 4. Check your manual backup. Only the launcher makes extra `.bak` copies in `MANIFEST\deserialise\backup_YYYYMMDD_HHmmss`. It copies only `.utoc`, `.ucas`, `.pak`, `.uasset` and `.ubulk` files. It puts them all in one folder, so files with the same name can overwrite each other. It skips any path containing `MANIFEST` in any mix of upper and lower case. It never checks whether copies succeeded, even when it prints a success message.
-5. Run the launcher from the same `~mods` PowerShell window, or double-click `SkeletalMeshRepairTool.bat` in Windows Explorer.
+5. Double-click `SkeletalMeshRepairTool.bat` in Windows Explorer or run the launcher from the same `~mods` PowerShell window:
 
 ```powershell
 .\SkeletalMeshRepairTool.bat
