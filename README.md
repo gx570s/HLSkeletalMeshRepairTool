@@ -14,8 +14,8 @@ This tool updates old-format skeletal mesh mods for the post-2025 game update. I
 
 ```text
 Extracted folder\
+├── README.md
 ├── SkeletalMeshRepairTool.bat
-├── SkeletalMeshRepairTool_README.md
 └── SkeletalMeshRepairTool\
     ├── migrate_mods.py
     ├── seven other Python files
@@ -37,8 +37,8 @@ Extracted folder\
 ```text
 Phoenix\Content\Paks\~mods\
 ├── Your existing mods and subfolders
+├── README.md
 ├── SkeletalMeshRepairTool.bat
-├── SkeletalMeshRepairTool_README.md
 ├── SkeletalMeshRepairTool\
 │   └── migrate_mods.py (plus the other py files shown above)
 └── MANIFEST\
