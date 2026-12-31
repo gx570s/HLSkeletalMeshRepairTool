@@ -55,9 +55,11 @@ Phoenix\Content\Paks\~mods\
 4. Check that the PowerShell prompt ends in `\~mods>`. Stay in this folder for every command so the launcher can find its files.
 5. Type `python --version` and press **Enter**. Check that it prints a Python 3 version before continuing.
 
+## Executing the repair tool
+
 **Choose option A or B to execute the repair tool.** Copy one command at a time, press **Enter** and wait for the PowerShell prompt to return. Stop if a command fails.
 
-## A. Run directly with Python
+### A. Run directly with Python
 
 1. Check your manual backup. This option creates **no backup** and needs no extra Python packages.
 2. Run this entire command as one line.
@@ -68,7 +70,7 @@ python SkeletalMeshRepairTool\migrate_mods.py "$PWD" -o "$PWD" --skip-unchanged 
 
 3. Continue to **Check the result** below.
 
-## B. Build the executable and run the batch launcher
+### B. Build the executable and run the batch launcher
 
 1. Install PyInstaller, a program that turns Python files into a Windows program. The build was verified with Python 3.10.11 and PyInstaller 6.22.3.
 
@@ -92,7 +94,7 @@ python -m PyInstaller --onefile --console --name repair_mods --distpath .\MANIFE
 
 6. Read the launcher messages and press a key when prompted to return to PowerShell.
 
-## Check the result
+## OPTIONAL: Detailed check of the result
 
 1. Immediately after A or B, type `$LASTEXITCODE` in the same PowerShell window and press **Enter**. A result of `0` means the command finished without reporting an error. Any other number means something went wrong. Read the messages above it.
 2. In File Explorer, open `~mods\MANIFEST\deserialise\repair_report.json` with Notepad. Check **Date modified** to make sure it's from this run. An early error can leave an old report or no report.
